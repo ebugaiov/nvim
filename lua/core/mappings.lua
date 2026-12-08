@@ -14,6 +14,11 @@ vim.keymap.set("n", "<leader>q", "<cmd>quit<CR>", {
     desc = "Quit",
 })
 
+-- Close buffer
+vim.keymap.set("n", "<leader>x", "<cmd>bdelete<CR>", {
+    desc = "Close buffer",
+})
+
 -- Clear search highlighting
 vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>", {
     desc = "Clear search highlight",
