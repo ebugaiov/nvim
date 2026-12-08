@@ -14,6 +14,8 @@ The leader key is <kbd>Space</kbd>, so `<leader>` below means <kbd>Space</kbd>.
 - **git** for gitsigns and plugin management
 - **ripgrep** for Telescope live grep
 - **make** and a C compiler for `telescope-fzf-native`
+- **tree-sitter CLI** (0.26.1+) and a C compiler to build Treesitter parsers
+  (`brew install tree-sitter-cli`)
 - Language toolchains you want to work with (Go, Python, ...) – LSP servers themselves are installed by Mason
 
 ## Structure
@@ -33,6 +35,7 @@ lua/
     lualine.lua           -- statusline
     telescope.lua         -- fuzzy finder
     cmp.lua               -- completion engine and sources
+    treesitter.lua        -- parser install + syntax highlighting
     lsp.lua               -- LSP config, diagnostics and LSP keymaps
     mason.lua             -- LSP server installer
 lazy-lock.json            -- pinned plugin versions (commit this file)
@@ -50,6 +53,7 @@ lazy-lock.json            -- pinned plugin versions (commit this file)
 | [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) | Statusline (global statusline enabled) |
 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Fuzzy finding files, grep, buffers, help |
 | [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) | Completion (LSP, path, buffer, cmdline) |
+| [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Syntax highlighting for Lua, Go, Python, Vim and more |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | LSP setup for `lua_ls`, `gopls`, `ruff`, `basedpyright` |
 | [mason.nvim](https://github.com/mason-org/mason.nvim) | Installs and manages LSP servers |
 
