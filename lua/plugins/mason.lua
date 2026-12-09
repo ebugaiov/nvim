@@ -11,11 +11,9 @@ return {
             "mason-org/mason.nvim",
         },
         config = function()
-            require("mason-lspconfig").setup(
-                {
-                    ensure_installed = { "lua_ls", "gopls", "ruff", "basedpyright", }
-                }
-            )
+            require("mason-lspconfig").setup({
+                ensure_installed = { "lua_ls", "gopls", "ruff", "basedpyright", "ansiblels" },
+            })
         end
     }
 }

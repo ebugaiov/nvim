@@ -116,8 +116,8 @@ floating windows for details.
 
 ## Keybindings
 
-All mappings live in `lua/core/mappings.lua`, `lua/plugins/telescope.lua` and
-`lua/plugins/lsp.lua`.
+All mappings live in `lua/core/mappings.lua`, `lua/plugins/telescope.lua`,
+`lua/plugins/lsp.lua`, `lua/plugins/gitsigns.lua`, and `lua/plugins/cmp.lua`.
 
 ### Editor basics
 

@@ -81,7 +81,37 @@ return {
 
 			vim.lsp.config("ruff", {})
 
-			vim.lsp.enable({ "lua_ls", "gopls", "ruff", "basedpyright" })
+			-- Ansible.
+			vim.lsp.config("ansiblels", {
+				root_markers = {
+					{ "ansible.cfg", ".ansible-lint" },
+					"galaxy.yml",
+					"requirements.yml",
+					".git",
+				},
+				settings = {
+					ansible = {
+						python = {
+							interpreterPath = "/opt/homebrew/opt/ansible/libexec/bin/python",
+						},
+						ansible = {
+							path = "ansible",
+						},
+						executionEnvironment = {
+							enabled = false,
+						},
+						validation = {
+							enabled = true,
+							lint = {
+								enabled = true,
+								path = "ansible-lint",
+							},
+						},
+					},
+				},
+			})
+
+			vim.lsp.enable({ "lua_ls", "gopls", "ruff", "basedpyright", "ansiblels" })
 
 			-- Diagnostics UI.
 			vim.diagnostic.config({
