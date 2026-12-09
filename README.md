@@ -207,6 +207,11 @@ renaming a symbol, choosing a code action, or answering an LSP prompt — opens 
 centered floating window instead of the command line. When Telescope is available,
 dressing uses it as the picker for selection lists.
 
+Popups share a solid dark background with a rounded blue border and a centered
+bold title, so they stand out from the transparent editor. The look is defined in
+`lua/plugins/onedark.lua` (float and Telescope highlights) and
+`lua/plugins/dressing.lua` (window behavior).
+
 ### Git (gitsigns)
 
 Available in every buffer with changes (set in `lua/plugins/gitsigns.lua`):
