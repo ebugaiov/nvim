@@ -3,7 +3,7 @@
 A personal, Lua-based Neovim setup built on [lazy.nvim](https://github.com/folke/lazy.nvim).
 
 It is intentionally small and readable: good defaults, a file explorer, fuzzy finding,
-git integration, completion, and LSP for Lua, Go and Python.
+git integration, completion, LSP for Lua, Go and Python, and polished input/select prompts.
 
 The leader key is <kbd>Space</kbd>, so `<leader>` below means <kbd>Space</kbd>.
 
@@ -35,6 +35,7 @@ lua/
     lualine.lua           -- statusline
     telescope.lua         -- fuzzy finder
     cmp.lua               -- completion engine and sources
+    dressing.lua          -- nicer vim.ui.input / vim.ui.select prompts
     treesitter.lua        -- parser install + syntax highlighting
     lsp.lua               -- LSP config, diagnostics and LSP keymaps
     mason.lua             -- LSP server installer
@@ -53,6 +54,7 @@ lazy-lock.json            -- pinned plugin versions (commit this file)
 | [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) | Statusline (global statusline enabled) |
 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Fuzzy finding files, grep, buffers, help |
 | [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) | Completion (LSP, path, buffer, cmdline) |
+| [dressing.nvim](https://github.com/stevearc/dressing.nvim) | Floating prompts for `vim.ui.input` / `vim.ui.select` |
 | [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Syntax highlighting for Lua, Go, Python, Vim and more |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | LSP setup for `lua_ls`, `gopls`, `ruff`, `basedpyright` |
 | [mason.nvim](https://github.com/mason-org/mason.nvim) | Installs and manages LSP servers |
@@ -197,6 +199,13 @@ The single-letter keys are neo-tree defaults and only work inside the tree.
 | `<Tab>` / `<S-Tab>` | Select next / previous item |
 | `<CR>` | Confirm selection |
 | `<C-e>` | Abort completion |
+
+### Prompts (dressing)
+
+Anything that uses Neovim's `vim.ui.input` / `vim.ui.select` APIs — for example
+renaming a symbol, choosing a code action, or answering an LSP prompt — opens in a
+centered floating window instead of the command line. When Telescope is available,
+dressing uses it as the picker for selection lists.
 
 ### Git (gitsigns)
 
