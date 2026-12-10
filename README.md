@@ -2,7 +2,7 @@
 
 A personal, Lua-based Neovim setup built on [lazy.nvim](https://github.com/folke/lazy.nvim).
 
-It is intentionally small and readable: good defaults, a file explorer, fuzzy finding,
+It is intentionally small and readable: good defaults, a start screen, a file explorer, fuzzy finding,
 git integration, completion, LSP for Lua, Go and Python, automatic formatting on save,
 and polished input/select prompts.
 
@@ -35,6 +35,7 @@ lua/
     gitsigns.lua          -- git hunks in the sign column
     bufferline.lua        -- buffer tabs at the top
     lualine.lua           -- statusline
+    snacks.lua            -- start/dashboard screen
     telescope.lua         -- fuzzy finder
     cmp.lua               -- completion engine and sources
     dressing.lua          -- nicer vim.ui.input / vim.ui.select prompts
@@ -56,6 +57,7 @@ lazy-lock.json            -- pinned plugin versions (commit this file)
 | [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | Added/changed/deleted markers in the gutter |
 | [bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | Buffer tabs, cycled with `<Tab>` / `<S-Tab>` |
 | [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) | Statusline (global statusline enabled) |
+| [snacks.nvim](https://github.com/folke/snacks.nvim) | Start/dashboard screen with quick actions, recent files and projects |
 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Fuzzy finding files, grep, buffers, help |
 | [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) | Completion (LSP, path, buffer, cmdline) |
 | [dressing.nvim](https://github.com/stevearc/dressing.nvim) | Floating prompts for `vim.ui.input` / `vim.ui.select` |

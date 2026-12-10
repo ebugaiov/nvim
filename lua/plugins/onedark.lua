@@ -28,6 +28,18 @@ return {
                     NeoTreeFloatBorder = { fg = "$blue", bg = "$bg_d" },
                     NeoTreeFloatTitle  = { fg = "$blue", bg = "$bg_d", fmt = "bold" },
                     NeoTreeTitleBar    = { fg = "$blue", bg = "$bg_d", fmt = "bold" },
+
+                    -- snacks.nvim dashboard (matches the transparent theme)
+                    SnacksDashboardNormal  = { fg = "$fg", bg = "none" },
+                    SnacksDashboardHeader  = { fg = "$blue" },
+                    SnacksDashboardIcon    = { fg = "$blue" },
+                    SnacksDashboardDesc    = { fg = "$fg" },
+                    SnacksDashboardKey     = { fg = "$orange", fmt = "bold" },
+                    SnacksDashboardFooter  = { fg = "$grey" },
+                    SnacksDashboardSpecial = { fg = "$purple" },
+                    SnacksDashboardTitle   = { fg = "$blue", fmt = "bold" },
+                    SnacksDashboardDir     = { fg = "$grey" },
+                    SnacksDashboardFile    = { fg = "$fg" },
                 },
             })
             require("onedark").load()
