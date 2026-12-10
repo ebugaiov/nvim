@@ -138,9 +138,6 @@ return {
 					map("K", vim.lsp.buf.hover, "Hover documentation")
 					map("<leader>rn", vim.lsp.buf.rename, "Rename symbol")
 					map("<leader>ca", vim.lsp.buf.code_action, "Code action")
-					map("<leader>f", function()
-						vim.lsp.buf.format({ async = true })
-					end, "Format buffer")
 
 					map("[d", function()
 						vim.diagnostic.jump({ count = -1, float = true })
