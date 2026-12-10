@@ -21,6 +21,13 @@ return {
                     TelescopePreviewNormal = { fg = "$fg", bg = "$bg_d" },
                     TelescopePreviewBorder = { fg = "$blue", bg = "$bg_d" },
                     TelescopeTitle         = { fg = "$blue", bg = "$bg_d", fmt = "bold" },
+
+                    -- neo-tree add/rename popups (pre-defined here so
+                    -- neo-tree's `highlight default` does not override them)
+                    NeoTreeFloatNormal = { fg = "$fg", bg = "$bg_d" },
+                    NeoTreeFloatBorder = { fg = "$blue", bg = "$bg_d" },
+                    NeoTreeFloatTitle  = { fg = "$blue", bg = "$bg_d", fmt = "bold" },
+                    NeoTreeTitleBar    = { fg = "$blue", bg = "$bg_d", fmt = "bold" },
                 },
             })
             require("onedark").load()

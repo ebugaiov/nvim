@@ -163,6 +163,8 @@ Window splits:
 | `?` | Show all neo-tree mappings |
 
 The single-letter keys are neo-tree defaults and only work inside the tree.
+Add, rename and other input prompts open in a floating popup styled like the
+dressing prompts: solid dark background, rounded blue border and a bold title.
 
 ### Telescope (fuzzy finder)
 

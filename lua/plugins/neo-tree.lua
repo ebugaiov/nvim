@@ -16,6 +16,8 @@ return {
       end
 
       require("neo-tree").setup({
+        -- Add / rename inputs use a rounded floating popup to match dressing
+        popup_border_style = "rounded",
         default_component_configs = {
           git_status = {
             symbols = {
