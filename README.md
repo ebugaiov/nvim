@@ -38,6 +38,7 @@ lua/
     dressing.lua          -- nicer vim.ui.input / vim.ui.select prompts
     treesitter.lua        -- parser install + syntax highlighting
     lsp.lua               -- LSP config, diagnostics and LSP keymaps
+    trouble.lua           -- diagnostics / symbols / qflist list views
     mason.lua             -- LSP server installer
 lazy-lock.json            -- pinned plugin versions (commit this file)
 ```
@@ -57,6 +58,7 @@ lazy-lock.json            -- pinned plugin versions (commit this file)
 | [dressing.nvim](https://github.com/stevearc/dressing.nvim) | Floating prompts for `vim.ui.input` / `vim.ui.select` |
 | [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Syntax highlighting for Lua, Go, Python, Vim and more |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | LSP setup for `lua_ls`, `gopls`, `ruff`, `basedpyright` |
+| [trouble.nvim](https://github.com/folke/trouble.nvim) | Pretty lists for diagnostics, symbols, LSP results, quickfix |
 | [mason.nvim](https://github.com/mason-org/mason.nvim) | Installs and manages LSP servers |
 
 ## Signs and Icons
@@ -119,7 +121,8 @@ floating windows for details.
 ## Keybindings
 
 All mappings live in `lua/core/mappings.lua`, `lua/plugins/telescope.lua`,
-`lua/plugins/lsp.lua`, `lua/plugins/gitsigns.lua`, and `lua/plugins/cmp.lua`.
+`lua/plugins/lsp.lua`, `lua/plugins/gitsigns.lua`, `lua/plugins/trouble.lua`,
+and `lua/plugins/cmp.lua`.
 
 ### Editor basics
 
@@ -191,6 +194,26 @@ dressing prompts: solid dark background, rounded blue border and a bold title.
 | `<leader>td` | Show diagnostic in a float |
 | `<leader>ds` | Document symbols |
 | `<leader>ws` | Workspace symbols |
+
+### Lists (trouble)
+
+Trouble's own suggested mappings use the `<leader>x` and `<leader>c` prefixes. This
+config already uses `<leader>x` to close a buffer and `<leader>ca` for code actions,
+so trouble is mapped under `<leader>t` instead (next to the existing `<leader>td`
+diagnostic float) to avoid prefix conflicts and key delay.
+
+| Key | Action |
+| --- | --- |
+| `<leader>tt` | Workspace diagnostics |
+| `<leader>tT` | Buffer diagnostics |
+| `<leader>ts` | Document symbols |
+| `<leader>tl` | LSP definitions / references / implementations |
+| `<leader>tq` | Quickfix list |
+| `<leader>tQ` | Location list |
+
+Inside a trouble window the plugin's own buffer-local mappings apply, for example
+`q` to close, `<CR>` / `o` to jump, `p` to preview, `r` to refresh, `s` to cycle the
+severity filter and `?` to show all actions.
 
 ### Completion (insert mode)
 
